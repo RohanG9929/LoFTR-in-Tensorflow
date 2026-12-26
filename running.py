@@ -11,14 +11,13 @@ try:
 except:
   print("Directory is fine")
 print(tf.__version__)
-print(tf.keras.__version__)
 config,_config = giveConfig()
 
 
 
 #Creating the matcher 
 matcher=LoFTR(config=_config['loftr']) 
-matcher.load_weights("./weights/megadepth/cp_Megadepth.ckpt")
+matcher.load_weights("./weights/megadepth/cp_megadepth.ckpt")
 
 #loading in the images for the current batch
 img0_pth = "./other/capitolTest1.jpg"#"./src/training/datasets/unused/Scenes/scene3/Images/628.jpg"

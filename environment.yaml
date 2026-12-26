@@ -2,19 +2,13 @@ name: loftr_tf
 
 channels:
   - conda-forge
-  - defaults
 
 dependencies:
-  - python=3.9
+  - python=3.11
   - pip
   - pip:
-    - matplotlib
-    - opencv-contrib-python
-    - tensorflow
-    - tensorflow-addons
+    - -r requirements.txt
+    # used by the training scripts only
+    - h5py
     - imageio
     - loguru
-    - einops==0.6.0
-    - numpy
-    - h5py
-    - zlib

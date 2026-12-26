@@ -111,8 +111,8 @@ class FineMatching(tf.keras.Model):
         #[1,H,W,2]
         # grid = grid.to(input.dtype)
 
-        pos_x = tf.convert_to_tensor(tf.reshape(grid[..., 0],-1))
-        pos_y = tf.convert_to_tensor(tf.reshape(grid[..., 1],-1))
+        pos_x = tf.convert_to_tensor(tf.reshape(grid[..., 0],[-1]))
+        pos_y = tf.convert_to_tensor(tf.reshape(grid[..., 1],[-1]))
         # pos_x: torch.Tensor = grid[..., 0].reshape(-1)
         # pos_y: torch.Tensor = grid[..., 1].reshape(-1)
         

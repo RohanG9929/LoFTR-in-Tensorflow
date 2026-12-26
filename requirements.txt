@@ -1,0 +1,6 @@
+tensorflow>=2.16
+tf-keras>=2.16
+opencv-python
+einops
+numpy
+matplotlib

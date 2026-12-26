@@ -1,5 +1,4 @@
 import tensorflow as tf
-import tensorflow_addons as tfa
 import numpy as np
 from einops.einops import rearrange
 # print(tf.__version__)
@@ -98,7 +97,7 @@ class ResNetFPN_8_2(tf.keras.Model):
                 #nn.init.kaiming_normal_(m.weight, mode='fan_out', nonlinearity='relu')
                 wt_initializer = tf.keras.initializers.HeNormal()
                 m.kernel_initializer = wt_initializer
-            elif isinstance(m, (tf.keras.layers.BatchNormalization, tfa.layers.GroupNormalization)):
+            elif isinstance(m, tf.keras.layers.BatchNormalization):
                 # nn.init.constant_(m.weight, 1)
                 # nn.init.constant_(m.bias, 0)
                 wt_initializer = tf.keras.initializers.Constant(1)
